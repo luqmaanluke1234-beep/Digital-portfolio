@@ -1,0 +1,88 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: white;
+    color: #5c0a0a;
+}
+
+.header {
+    background-color: #222;
+    padding: 20px;
+}
+
+.navigation__list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 0;
+}
+
+.navigation__list a {
+    color: white;
+    text-decoration: none;
+}
+
+.navigation__list a:hover {
+    text-decoration: underline;
+}
+
+.main {
+    max-width: 900px;
+    margin: auto;
+    padding: 30px;
+}
+
+.intro {
+    margin-bottom: 30px;
+}
+
+.intro__title {
+    font-size: 32px;
+}
+
+.intro__text {
+    line-height: 1.6;
+}
+
+.overview {
+    margin-bottom: 30px;
+}
+
+.profile__image {
+    max-width: 100%;
+    height: auto;
+}
+
+.skills__table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.skills__table th,
+.skills__table td {
+    border: 1px solid #777;
+    padding: 10px;
+    text-align: left;
+}
+
+.project {
+    margin-bottom: 30px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.confirmation {
+    padding: 20px;
+}
+
+.footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}

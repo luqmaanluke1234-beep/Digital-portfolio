@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mina projekt inom programmering och IT">
+    <title>Projekt - Digital Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navigation" aria-label="Huvudmeny">
+            <ul class="navigation__list">
+                <li><a href="index.html">Startsida</a></li>
+                <li><a href="om-mig.html">Om mig</a></li>
+                <li><a href="kompetenser.html">Kompetenser</a></li>
+                <li><a href="projekt.html" aria-current="page">Projekt</a></li>
+                <li><a href="utbildning.html">Utbildning</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main">
+        <h1>Mina projekt</h1>
+
+        <article class="project">
+            <h2 class="project__title">Digital portfolio</h2>
+
+            <p class="project__description">
+                En hemsida utvecklad med HTML och CSS
+                för att presentera kompetenser och erfarenheter.
+            </p>
+
+            <!-- JS: Förbereder en framtida funktion
+                 som visar mer information om projektet. -->
+
+            <button type="button"
+                    class="project__button"
+                    data-js-action="show"
+                    data-project="portfolio">
+                Visa mer
+            </button>
+
+            <p class="project__result"
+               data-js-target="details"
+               aria-live="polite"></p>
+        </article>
+
+        <article class="project">
+            <h2 class="project__title">Pythonprogram</h2>
+
+            <p class="project__description">
+                Ett program som använder datastrukturer
+                för att lagra och presentera information.
+            </p>
+        </article>
+
+        <article class="project">
+            <h2 class="project__title">C#-program</h2>
+
+            <p class="project__description">
+                Ett programmeringsprojekt som använder
+                klasser, metoder och objekt.
+            </p>
+        </article>
+    </main>
+
+    <footer class="footer">
+        <p class="footer__text">&copy; 2026 Digital Portfolio</p>
+    </footer>
+
+</body>
+</html>
