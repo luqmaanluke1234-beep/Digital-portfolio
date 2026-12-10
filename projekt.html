@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="sv">
 <head>
@@ -10,7 +11,7 @@
 </head>
 <body>
 
-    <header class="header">
+    <header class="site-banner">
         <nav class="navigation" aria-label="Huvudmeny">
             <ul class="navigation__list">
                 <li><a href="index.html">Startsida</a></li>
@@ -23,53 +24,53 @@
         </nav>
     </header>
 
-    <main class="main">
+    <main class="page-layout">
         <h1>Mina projekt</h1>
 
-        <article class="project">
-            <h2 class="project__title">Digital portfolio</h2>
+        <article class="project-card">
+            <h2 class="project-card__title">Digital portfolio</h2>
 
-            <p class="project__description">
+            <p class="project-card__description">
                 En hemsida utvecklad med HTML och CSS
                 för att presentera kompetenser och erfarenheter.
             </p>
 
-            <!-- JS: Förbereder en framtida funktion
-                 som visar mer information om projektet. -->
-
+            <!-- JS ACTION-krok -->
             <button type="button"
-                    class="project__button"
+                    class="project-card__button"
                     data-js-action="show"
                     data-project="portfolio">
                 Visa mer
             </button>
 
-            <p class="project__result"
+            <p class="project-card__details"
                data-js-target="details"
                aria-live="polite"></p>
         </article>
 
-        <article class="project">
-            <h2 class="project__title">Pythonprogram</h2>
+        <article class="project-card">
+            <h2 class="project-card__title">Pythonprogram</h2>
 
-            <p class="project__description">
+            <p class="project-card__description">
                 Ett program som använder datastrukturer
                 för att lagra och presentera information.
             </p>
         </article>
 
-        <article class="project">
-            <h2 class="project__title">C#-program</h2>
+        <article class="project-card">
+            <h2 class="project-card__title">C#-program</h2>
 
-            <p class="project__description">
+            <p class="project-card__description">
                 Ett programmeringsprojekt som använder
                 klasser, metoder och objekt.
             </p>
         </article>
     </main>
 
-    <footer class="footer">
-        <p class="footer__text">&copy; 2026 Digital Portfolio</p>
+    <footer class="site-footer">
+        <p class="site-footer__copyright">
+            &copy; 2026 Digital Portfolio
+        </p>
     </footer>
 
 </body>
