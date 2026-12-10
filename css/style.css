@@ -1,3 +1,4 @@
+
 body {
     font-family: Arial, sans-serif;
     margin: 0;
@@ -5,7 +6,7 @@ body {
     color: #5c0a0a;
 }
 
-.header {
+.site-banner {
     background-color: #222;
     padding: 20px;
 }
@@ -27,46 +28,46 @@ body {
     text-decoration: underline;
 }
 
-.main {
+.page-layout {
     max-width: 900px;
     margin: auto;
     padding: 30px;
 }
 
-.intro {
+.welcome-card {
     margin-bottom: 30px;
 }
 
-.intro__title {
+.welcome-card__title {
     font-size: 32px;
 }
 
-.intro__text {
+.welcome-card__description {
     line-height: 1.6;
 }
 
-.overview {
+.portfolio-summary {
     margin-bottom: 30px;
 }
 
-.profile__image {
+.profile-card__avatar {
     max-width: 100%;
     height: auto;
 }
 
-.skills__table {
+.skills-card__matrix {
     width: 100%;
     border-collapse: collapse;
 }
 
-.skills__table th,
-.skills__table td {
+.skills-card__matrix th,
+.skills-card__matrix td {
     border: 1px solid #777;
     padding: 10px;
     text-align: left;
 }
 
-.project {
+.project-card {
     margin-bottom: 30px;
 }
 
@@ -76,13 +77,51 @@ body {
     gap: 10px;
 }
 
-.confirmation {
+.confirmation-card {
     padding: 20px;
 }
 
-.footer {
+.site-footer {
     background-color: #222;
     color: white;
     text-align: center;
     padding: 20px;
+}
+
+/* Knappar för portfolions komponenter */
+
+.portfolio-summary__button,
+.profile-card__button,
+.skills-card__button,
+.project-card__button,
+.contact-card__button,
+.experience-card__button,
+.contact-form__button {
+    background-color: #5c0a0a;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.portfolio-summary__button:hover,
+.profile-card__button:hover,
+.skills-card__button:hover,
+.project-card__button:hover,
+.contact-card__button:hover,
+.experience-card__button:hover,
+.contact-form__button:hover {
+    background-color: #222;
+}
+
+/* Tillgänglighet vid tangentbordsnavigering */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #005fcc;
+    outline-offset: 3px;
 }
