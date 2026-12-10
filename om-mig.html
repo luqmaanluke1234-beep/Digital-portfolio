@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="sv">
 <head>
@@ -10,7 +11,7 @@
 </head>
 <body>
 
-    <header class="header">
+    <header class="site-banner">
         <nav class="navigation" aria-label="Huvudmeny">
             <ul class="navigation__list">
                 <li><a href="index.html">Startsida</a></li>
@@ -23,33 +24,55 @@
         </nav>
     </header>
 
-    <main class="main">
-        <section class="profile">
-            <h1 class="profile__title">Om mig</h1>
+    <main class="page-layout">
+        <section class="profile-card">
+            <h1 class="profile-card__title">Om mig</h1>
 
-            <p class="profile__text">
+            <p class="profile-card__description">
                 Jag studerar systemutveckling och är
                 intresserad av programmering och IT.
             </p>
 
-            <figure class="profile__figure">
-                <img class="profile__image"
+            <figure class="profile-card__portrait">
+                <img class="profile-card__avatar"
                      src="images/profil.jpg"
                      alt="Porträtt av portfolions ägare"
                      width="300">
-                <figcaption>Min profilbild</figcaption>
+                <figcaption class="profile-card__caption">
+                    Min profilbild
+                </figcaption>
             </figure>
 
-            <h2>Mina karriärmål</h2>
-            <p>
+            <h2 class="profile-card__subtitle">Mina karriärmål</h2>
+
+            <p class="profile-card__description">
                 Mitt mål är att arbeta som systemutvecklare
                 och utveckla användarvänliga IT-system.
             </p>
+
+            <!-- JS ACTION-krok -->
+            <button type="button"
+                    class="profile-card__button"
+                    data-js-action="toggle-bio"
+                    data-info="extra-info"
+                    aria-controls="extra-info"
+                    aria-expanded="false">
+                Visa mer information
+            </button>
+
+            <p class="profile-card__description"
+               id="extra-info" hidden>
+                Jag vill fortsätta utveckla mina kunskaper
+                inom programmering och webbutveckling.
+            </p>
+
         </section>
     </main>
 
-    <footer class="footer">
-        <p class="footer__text">&copy; 2026 Digital Portfolio</p>
+    <footer class="site-footer">
+        <p class="site-footer__copyright">
+            &copy; 2026 Digital Portfolio
+        </p>
     </footer>
 
 </body>
