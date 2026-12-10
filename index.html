@@ -1,5 +1,7 @@
+
 <!DOCTYPE html>
 <html lang="sv">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,7 +13,7 @@
 
 <body>
 
-    <header class="header">
+    <header class="site-banner">
         <nav class="navigation" aria-label="Huvudmeny">
             <ul class="navigation__list">
                 <li>
@@ -36,12 +38,14 @@
         </nav>
     </header>
 
-    <main class="main">
+    <main class="page-layout">
 
-        <section class="intro">
-            <h1 class="intro__title">Välkommen till min digitala portfolio</h1>
+        <section class="welcome-card">
+            <h1 class="welcome-card__title">
+                Välkommen till min digitala portfolio
+            </h1>
 
-            <p class="intro__text">
+            <p class="welcome-card__description">
                 Jag är en student som studerar systemutveckling
                 vid Högskolan Dalarna. Jag är intresserad av
                 programmering, webbutveckling och IT.
@@ -50,23 +54,40 @@
             </p>
         </section>
 
-        <section class="overview">
-            <h2 class="overview__title">Om portfolion</h2>
+        <section class="portfolio-summary">
+            <h2 class="portfolio-summary__title">Om portfolion</h2>
 
-            <p class="overview__text">
+            <p class="portfolio-summary__description">
                 På denna hemsida kan du läsa om mina kompetenser,
                 projekt, utbildning och arbetslivserfarenheter.
                 Du kan även kontakta mig genom kontaktformuläret.
             </p>
+
+            <button type="button"
+                    class="portfolio-summary__button"
+                    data-js-action="toggle-bio"
+                    data-info="extra-info"
+                    aria-controls="extra-info"
+                    aria-expanded="false">
+                Visa mer information
+            </button>
+
+            <p class="portfolio-summary__description"
+               id="extra-info" hidden>
+                Jag är särskilt intresserad av programmering
+                och systemutveckling.
+            </p>
+
         </section>
 
     </main>
 
-    <footer class="footer">
-        <p class="footer__text">
+    <footer class="site-footer">
+        <p class="site-footer__copyright">
             &copy; 2026 Digital Portfolio
         </p>
     </footer>
 
 </body>
+
 </html>
