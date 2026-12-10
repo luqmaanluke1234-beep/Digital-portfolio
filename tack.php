@@ -1,3 +1,4 @@
+
 <?php
 $name = $_POST["name"] ?? "";
 $email = $_POST["email"] ?? "";
@@ -19,7 +20,7 @@ $message = $_POST["message"] ?? "";
 
 <body>
 
-    <header class="header">
+    <header class="site-banner">
         <nav class="navigation" aria-label="Huvudmeny">
             <ul class="navigation__list">
                 <li><a href="index.html">Startsida</a></li>
@@ -32,47 +33,49 @@ $message = $_POST["message"] ?? "";
         </nav>
     </header>
 
-    <main class="main">
-        <section class="confirmation">
+    <main class="page-layout">
+        <section class="confirmation-card">
 
-            <h1 class="confirmation__title">Tack!</h1>
+            <h1 class="confirmation-card__title">Tack!</h1>
 
-            <p class="confirmation__text">
+            <p class="confirmation-card__description">
                 Hej <?php echo htmlspecialchars($name); ?>!
                 Tack för ditt meddelande.
             </p>
 
-            <h2>Dina uppgifter</h2>
+            <h2 class="confirmation-card__subtitle">
+                Dina uppgifter
+            </h2>
 
-            <p>
+            <p class="confirmation-card__detail">
                 Namn: <?php echo htmlspecialchars($name); ?>
             </p>
 
-            <p>
+            <p class="confirmation-card__detail">
                 E-post: <?php echo htmlspecialchars($email); ?>
             </p>
 
-            <p>
+            <p class="confirmation-card__detail">
                 Ämne: <?php echo htmlspecialchars($subject); ?>
             </p>
 
-            <p>
+            <p class="confirmation-card__detail">
                 Kontaktmetod: <?php echo htmlspecialchars($contact_method); ?>
             </p>
 
-            <p>
+            <p class="confirmation-card__detail">
                 Meddelande: <?php echo htmlspecialchars($message); ?>
             </p>
 
-            <a class="confirmation__link" href="index.html">
+            <a class="confirmation-card__return-link" href="index.html">
                 Tillbaka till startsidan
             </a>
 
         </section>
     </main>
 
-    <footer class="footer">
-        <p class="footer__text">
+    <footer class="site-footer">
+        <p class="site-footer__copyright">
             &copy; 2026 Digital Portfolio
         </p>
     </footer>
