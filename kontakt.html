@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="sv">
 <head>
@@ -10,7 +11,7 @@
 </head>
 <body>
 
-    <header class="header">
+    <header class="site-banner">
         <nav class="navigation" aria-label="Huvudmeny">
             <ul class="navigation__list">
                 <li><a href="index.html">Startsida</a></li>
@@ -23,9 +24,9 @@
         </nav>
     </header>
 
-    <main class="main">
-        <section class="contact">
-            <h1 class="contact__title">Kontakt</h1>
+    <main class="page-layout">
+        <section class="contact-card">
+            <h1 class="contact-card__title">Kontakt</h1>
 
             <p>Kontakta mig genom formuläret nedan.</p>
 
@@ -92,11 +93,30 @@
                 </button>
 
             </form>
+
+            <!-- JS ACTION-krok -->
+            <button type="button"
+                    class="contact-card__button"
+                    data-js-action="toggle-bio"
+                    data-info="extra-info"
+                    aria-controls="extra-info"
+                    aria-expanded="false">
+                Visa mer information
+            </button>
+
+            <p class="contact-card__description"
+               id="extra-info" hidden>
+                Du kan kontakta mig för frågor om arbete,
+                samarbeten och mina projekt.
+            </p>
+
         </section>
     </main>
 
-    <footer class="footer">
-        <p class="footer__text">&copy; 2026 Digital Portfolio</p>
+    <footer class="site-footer">
+        <p class="site-footer__copyright">
+            &copy; 2026 Digital Portfolio
+        </p>
     </footer>
 
 </body>
