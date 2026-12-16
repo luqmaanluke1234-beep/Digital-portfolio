@@ -71,6 +71,22 @@ body {
     margin-bottom: 30px;
 }
 
+
+
+.project-card--featured {
+    border: 2px solid #5c0a0a;
+    padding: 20px;
+    border-radius: 4px;
+}
+
+
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
 .contact-form {
     display: flex;
     flex-direction: column;
@@ -88,7 +104,7 @@ body {
     padding: 20px;
 }
 
-/* Knappar för portfolions komponenter */
+
 
 .portfolio-summary__button,
 .profile-card__button,
@@ -115,7 +131,7 @@ body {
     background-color: #222;
 }
 
-/* Tillgänglighet vid tangentbordsnavigering */
+
 
 a:focus-visible,
 button:focus-visible,
@@ -124,4 +140,31 @@ select:focus-visible,
 textarea:focus-visible {
     outline: 3px solid #005fcc;
     outline-offset: 3px;
+}
+
+
+
+@media (max-width: 600px) {
+    .navigation__list {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .page-layout {
+        padding: 15px;
+    }
+
+    .welcome-card__title {
+        font-size: 24px;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-card__matrix th,
+    .skills-card__matrix td {
+        padding: 5px;
+        overflow-wrap: anywhere;
+    }
 }
